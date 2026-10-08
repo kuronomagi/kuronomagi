@@ -1,62 +1,45 @@
-# Hi, I'm kuronomagi 👋
+  # Hi, I'm Kazu 👋
 
-Full-stack engineer with 6+ years of experience in web and mobile application development.
+  Full-stack engineer based in Fukuoka, Japan, building web and mobile applications since 2018.
 
-## 🎯 About Me
+  ## 🎯 About Me
 
-- 🔧 **Current Focus:** Building web applications with Ruby on Rails, React, and Next.js
-- 📱 **Mobile Development:** Creating cross-platform apps with React Native
-- 📍 **Location:** Fukuoka, Japan
+  - 🔧 **Current Focus:** Building web applications with Ruby on Rails, React, Astro, and Next.js
+  - 📱 **Mobile Development:** Creating cross-platform apps with React Native
+  - 🤖 **AI-assisted Development:** Using AI coding tools in my daily development
+  - 📍 **Location:** Fukuoka, Japan
 
-## 🛠️ Tech Stack
+  ## 🛠️  Tech Stack
 
-### Languages & Core Technologies
-[![My Skills](https://skillicons.dev/icons?i=ruby,rails,ts,js,html,css)](https://skillicons.dev)
+  ### Languages
+  [![Languages](https://skillicons.dev/icons?i=ruby,ts,js,html,css)](https://skillicons.dev)
 
-### Frontend Frameworks
-[![My Skills](https://skillicons.dev/icons?i=react,redux,nextjs,jquery)](https://skillicons.dev)
+  ### Frameworks & Libraries
+  [![Frameworks](https://skillicons.dev/icons?i=rails,react,nextjs,redux,astro,graphql,nodejs)](https://skillicons.dev)
 
-### Backend & Infrastructure
-[![My Skills](https://skillicons.dev/icons?i=aws,docker,terraform,firebase,mysql,redis)](https://skillicons.dev)
+  ![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+  ![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
 
-### Tools & Services
-[![My Skills](https://skillicons.dev/icons?i=git,github,gitlab,wordpress,notion)](https://skillicons.dev)
+  ### Infrastructure & Data
+  [![Infrastructure](https://skillicons.dev/icons?i=aws,docker,terraform,firebase,mysql,redis)](https://skillicons.dev)
 
-## 💼 Additional Skills & Experience
+  - **AWS:** ECS (Fargate), Lambda, EC2, ECR, Lightsail, S3, CloudFront, ALB, API Gateway, Route 53, VPC, RDS, ElastiCache for Redis, CloudWatch, IAM,
+  Certificate Manager
+  - **Deploy:** SST v3 / OpenNext, ecspresso, GitHub Actions
+  - **Firebase:** Cloud Messaging, Analytics, Remote Config
 
-### Mobile Development
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+  ### Testing & Tooling
+  [![Tooling](https://skillicons.dev/icons?i=git,github,githubactions,gitlab,vitest,pnpm)](https://skillicons.dev)
 
-### Payment Services
-![Shopify](https://img.shields.io/badge/Shopify-7AB55C?style=for-the-badge&logo=shopify&logoColor=white)
-![Stripe](https://img.shields.io/badge/Stripe-008CDD?style=for-the-badge&logo=stripe&logoColor=white)
-![GMO Payment](https://img.shields.io/badge/GMO_Payment-FF6B6B?style=for-the-badge&logoColor=white)
-![fincode](https://img.shields.io/badge/fincode-4A90E2?style=for-the-badge&logoColor=white)
-![pay.jp](https://img.shields.io/badge/pay.jp-00B9FF?style=for-the-badge&logoColor=white)
+  - RSpec, Vitest, Playwright, GraphQL Code Generator
 
-### AWS Services
-- **Compute**: EC2, ECS, ECR, Lambda, Lightsail
-- **Storage**: S3
-- **Database**: RDS, ElastiCache for Redis
-- **Network**: VPC, ALB, Route53, CloudFront, API Gateway
-- **Management**: CloudWatch, IAM, Certificate Manager
+  ### Payments & E-commerce
+  - **Payments:** Stripe, GMO Payment Gateway, fincode, PAY.JP
+  - **E-commerce:** Shopify (Liquid, Apps, API), ecforce
 
-### Development Tools
-- **Documentation**: Notion, esa, Kibela
-- **Communication**: Slack, ChatWork
-- **Version Control**: GitHub, GitLab, Backlog
-- **API Integration**: Notion API, Google API
+  <sub>Also worked with: jQuery, WordPress</sub>
 
-### E-commerce Platforms
-- **Shopify** (Liquid, Apps, API)
-- **EC-force**
-
-### Firebase Services
-- Cloud Messaging
-- Analytics
-- Remote Config
-
-## 📊 GitHub Analytics
+  ## 📊 GitHub Analytics
 
 <div align="center">
 
