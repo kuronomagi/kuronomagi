@@ -39,18 +39,6 @@
 
   <sub>Also worked with: jQuery, WordPress</sub>
 
-  ## 📊 GitHub Analytics
-
-<div align="center">
-
-  <!-- 3Dカレンダー -->
-  ![Calendar Metrics](https://raw.githubusercontent.com/kuronomagi/kuronomagi/main/calendar-metrics.svg)
-
-  <!-- 言語統計の詳細 -->
-  ![Language Metrics](https://raw.githubusercontent.com/kuronomagi/kuronomagi/main/language-metrics.svg)
-
-</div>
-
 <div align="center">
 
   ⚡ Always exploring new technologies and improving development efficiency
